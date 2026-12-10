@@ -1,0 +1,6 @@
+# Copy to .dev.vars for local development
+APP_SECRET=change-this-to-a-long-random-32-byte-hex-secret
+APP_NAME=Dancemail
+# Optional: configure default outbound provider via env (can also be configured in Settings UI)
+# RESEND_API_KEY=re_xxxxxxxxx
+# DEFAULT_FROM_DOMAIN=example.com
